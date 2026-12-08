@@ -2,9 +2,15 @@
 
 让堂吉诃德的普通觉醒换上惠惠的爆裂魔法演出，加入吟唱、法阵、爆炸和新封面。
 
-[下载 v0.4.1 测试版](https://github.com/Yindfeng/limbus-megumin/releases/tag/v0.4.1-beta)
+[下载 v0.4.2 独立安装包](https://github.com/Yindfeng/limbus-megumin/releases/tag/v0.4.2)
 
-下载后按 ZIP 内的说明安装或卸载。需要 BepInEx 6 的 IL2CPP 版和 Python 3.10 或更新版本。文件安装和还原已测试，游戏内加载待验证。
+适用于 Windows Steam 版。这是预编译缓存资源包，无需 BepInEx、皮肤管理器，也无需额外安装 Python 或编译器。
+
+完整解压，把 Installer 改名为 Installer.bat 后双击运行；卸载使用 Uninstaller.bat。安装时选择 Unity 缓存目录，可选安装语音。请保留安装目录中的 Backup，资源版本不匹配时不要强制覆盖。
+
+普通觉醒的中文名称与咏唱字幕由 TextInstaller.bat 单独安装，输入游戏目录或现有 LLC_zh-CN 汉化目录即可；用 TextUninstaller.bat 还原。已有完整包的用户可只下载文字补丁，解压到 Megumin Mod 文件夹。实际机制与侵蚀演出保持原样。
+
+作者：wind。
 
 ## 宣传图
 

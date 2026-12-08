@@ -1,0 +1,151 @@
+{
+  "patches": [
+    {
+      "file": "Egos.json",
+      "id": 20309,
+      "path": [
+        "name"
+      ],
+      "before": "以爱与憎之名",
+      "after": "爆裂魔法"
+    },
+    {
+      "file": "Egos.json",
+      "id": 20309,
+      "path": [
+        "desc"
+      ],
+      "before": "堂吉诃德的专用E.G.O装备",
+      "after": "堂吉诃德的专用E.G.O装备 · 惠惠（爆裂魔法）"
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "id": 2030911,
+      "path": [
+        "levelList",
+        0,
+        "name"
+      ],
+      "before": "以爱与憎之名-大阿卡纳光破斩！！！",
+      "after": "爆裂魔法——Explosion！！！"
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "id": 2030911,
+      "path": [
+        "levelList",
+        0,
+        "abName"
+      ],
+      "before": "憎恶皇后",
+      "after": "惠惠"
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "id": 2030911,
+      "path": [
+        "levelList",
+        1,
+        "name"
+      ],
+      "before": "以爱与憎之名-大阿卡纳光破斩！！！",
+      "after": "爆裂魔法——Explosion！！！"
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "id": 2030911,
+      "path": [
+        "levelList",
+        1,
+        "abName"
+      ],
+      "before": "憎恶皇后",
+      "after": "惠惠"
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "id": 2030911,
+      "path": [
+        "levelList",
+        2,
+        "name"
+      ],
+      "before": "以爱与憎之名-大阿卡纳光破斩！！！",
+      "after": "爆裂魔法——Explosion！！！"
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "id": 2030911,
+      "path": [
+        "levelList",
+        2,
+        "abName"
+      ],
+      "before": "憎恶皇后",
+      "after": "惠惠"
+    },
+    {
+      "file": "Passive_Ego.json",
+      "id": 2030911,
+      "path": [
+        "name"
+      ],
+      "before": "阿卡纳适应性回路",
+      "after": "爆裂魔法专精"
+    },
+    {
+      "file": "EGOVoiceDig/Voice_EGO_DonQuixote_3.json",
+      "id": "battle_awaken_20309_2",
+      "path": [
+        "dlg"
+      ],
+      "before": "比黑色更黑、比黑暗更暗的漆黑，在此寄托吾真红的金光吧！",
+      "after": "比黑色更黑，比黑暗更暗的漆黑，在此寄讬吾真红的金光吧！"
+    },
+    {
+      "file": "EGOVoiceDig/Voice_EGO_DonQuixote_3.json",
+      "id": "battle_awaken_20309_3",
+      "path": [
+        "dlg"
+      ],
+      "before": "觉醒之时的到来，荒谬教会的堕落章理，成为无形的扭曲而显现吧！",
+      "after": "觉醒之时的到来，荒谬教会的堕落章理，成为无形的扭曲而显现吧！"
+    },
+    {
+      "file": "EGOVoiceDig/Voice_EGO_DonQuixote_3.json",
+      "id": "battle_awaken_20309_4",
+      "path": [
+        "dlg"
+      ],
+      "before": "起舞吧，起舞吧，起舞吧！",
+      "after": "起舞吧，起舞吧，起舞吧！"
+    },
+    {
+      "file": "EGOVoiceDig/Voice_EGO_DonQuixote_3.json",
+      "id": "battle_awaken_20309_5",
+      "path": [
+        "dlg"
+      ],
+      "before": "吾之力量本源之愿的崩坏，无人可及的崩坏！将天地万象焚烧殆尽，自深渊降临吧！",
+      "after": "吾之力量本源之愿的崩坏，无人可及的崩坏，将天地万象焚烧殆尽自深渊降临吧，"
+    },
+    {
+      "file": "EGOVoiceDig/Voice_EGO_DonQuixote_3.json",
+      "id": "battle_awaken_20309_6",
+      "path": [
+        "dlg"
+      ],
+      "before": "这就是人类最强威力的攻击手段！",
+      "after": "这就是人类最强威力的攻击手段，"
+    },
+    {
+      "file": "EGOVoiceDig/Voice_EGO_DonQuixote_3.json",
+      "id": "battle_awaken_20309_1",
+      "path": [
+        "dlg"
+      ],
+      "before": "这就是究极攻击魔法——Explosion！",
+      "after": "这就是究级攻击魔法Explosion！"
+    }
+  ]
+}

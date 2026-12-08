@@ -1,0 +1,30 @@
+{
+  "character": "Megumin",
+  "target": 20309,
+  "version": "0.4.2",
+  "author": "wind",
+  "files": [
+    {
+      "relative": "95b13f629a5d6e4bfb368033437bf9d7/41bdef485d94fa730a6835fc49e1d1b3/__data",
+      "payload": "Assets/Installation/95b13f629a5d6e4bfb368033437bf9d7/41bdef485d94fa730a6835fc49e1d1b3/__data",
+      "sha256": "cde1e6f162ec3e1d98f447f721d6e7e44d69e7429216f085cc684b2d59c85cf5",
+      "allowed_before": [
+        "708ed9b1864ccd42c65c1964ab34c3c4a761b5f0458271e251c847945e52416d",
+        "19bc5421ffeec7c6d856fa23ad1a0683ab0b11fd95c6ba0773f78854033fe736",
+        "cde1e6f162ec3e1d98f447f721d6e7e44d69e7429216f085cc684b2d59c85cf5"
+      ]
+    },
+    {
+      "relative": "aa9c57905471b1af2cc69c8b16b04354/9faae69d885f0070fd18612b67db438c/__data",
+      "payload": "Assets/Installation/aa9c57905471b1af2cc69c8b16b04354/9faae69d885f0070fd18612b67db438c/__data",
+      "sha256": "a5115eba0c96c66223e50f815f2ab6a5134e9873b30309d5b01154ba7b956d2f",
+      "allowed_before": [
+        "0a3cc4a72b1b049bf5670e8db60a3c6299e65f7f7d8af8341f8ef1ceddc81e6d",
+        "33c8c01dfdc1c9335dee08f94e99bfd2475636af9874561fad9aaa5ab0985e54",
+        "e44a6fd6da6cc5a107bee587eb41fd1aba8e3a09b0af325c462409881ec8f272",
+        "a5115eba0c96c66223e50f815f2ab6a5134e9873b30309d5b01154ba7b956d2f"
+      ]
+    }
+  ],
+  "audio_samples": 6
+}

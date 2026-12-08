@@ -1,0 +1,149 @@
+{
+  "format": "megumin-20309-six-fadpcm-v1",
+  "target_ego": 20309,
+  "bank_stem": "Voice_Default_S6_3",
+  "sample_names_set_sha256": "9b77acdb1f648a0650cbf680454f58c166f30e582f23283069e6d226afe235b8",
+  "asset_format_sha256": "0895c045ee1c72e5422eae903beb902a572f4d7cdab9c994c483a7587def90d9",
+  "metadata_format_sha256": "0895c045ee1c72e5422eae903beb902a572f4d7cdab9c994c483a7587def90d9",
+  "asset_bank_identity_sha256": "aaf9dc637c503e998053961d30a7df886e9dd048cc4cc1f15648d7ee3ae28062",
+  "metadata_bank_identity_sha256": "6d00b24402bb8d79f88e7888296b79b5f55ba44bf8a138845e3cd93a9f1d9e0c",
+  "samples": [
+    {
+      "event_guid": "7b66451bbf729c469be0491e7c7446c4",
+      "timeline_guid": "805bc2d4b4162d43a27a2bb8193a68d9",
+      "inst_guid": "1e32ebd5f043f24383be22c9563aae11",
+      "wav_guid": "3bc2319ddf07d440905a526952d3298b",
+      "name": "battle_awaken_20309_1",
+      "file": "battle_awaken_20309_1.fadpcm",
+      "frequency": 48000,
+      "channels": 1,
+      "frames": 928800,
+      "header_without_offset_hex": "0038b08000000001",
+      "header_chunks_hex": "0900000480bb00000800001a0034323f",
+      "encoded_bytes": 508060,
+      "encoded_sha256": "7197a8c2d567456d47d71c3fafa379724e9448c88d90c918a0628cbabf1714fa",
+      "new_timeline_ticks": 929520,
+      "metadata_contract": {
+        "event_body_sha256": "fb67311723e52166d752b84a03e14de60f6bcae50cb1b88a4f8afb2f49fd1732",
+        "instrument_body_sha256": "c5166fd9be02e6f300db31d939a4e4b49eae898310edf24d838439f6cf79b5e8",
+        "timeline_without_length_sha256": "b56b910e25012fde1889e8a9cd69e8c5de954e0f945dbb513f3360e32da8b603"
+      },
+      "wav_record_without_index_sha256": "858055149fa86e73763fa91fe53022ca8ea0340338a2f1dd63f1ad031727134c"
+    },
+    {
+      "event_guid": "aaed43ba0cc0264c9d324cf3dda5f95b",
+      "timeline_guid": "9233a2ca512ebb449d0916258367fde0",
+      "inst_guid": "7d0041bf8fc661499d84cba623dd6e6d",
+      "wav_guid": "0b5c4d25ee53e44c8327b4e8ce3b72d5",
+      "name": "battle_awaken_20309_2",
+      "file": "battle_awaken_20309_2.fadpcm",
+      "frequency": 48000,
+      "channels": 1,
+      "frames": 403200,
+      "header_without_offset_hex": "00189c0000000001",
+      "header_chunks_hex": "0900000480bb00000800001a00d4223f",
+      "encoded_bytes": 220500,
+      "encoded_sha256": "8b682824d883ce497d87b0036e24910f065cf2b0c08c5cbbc6d5ae4bc261875d",
+      "new_timeline_ticks": 403920,
+      "metadata_contract": {
+        "event_body_sha256": "37f4b6d8eafcc4d07a18eda3659dd6c0c001209eba23e44ce6ac88fa9581370a",
+        "instrument_body_sha256": "828617c96975c14513127ee736f552991dddf2b20ab29d943b798b48e79553fe",
+        "timeline_without_length_sha256": "32723c9591aee237b87b0ab2857bc399f35b8eb707306f4c5e6dedfb6a01a7f0"
+      },
+      "wav_record_without_index_sha256": "83b26fd34fc6b65e814cefbfe13bf5ade7da95af32a97e7d1ac6768dbeb29892"
+    },
+    {
+      "event_guid": "d847c14af1479c4886ed23b305ba9a28",
+      "timeline_guid": "5313b5b4ca735b40b91a3101d03d4db4",
+      "inst_guid": "aa24a92779af7d489085241b0052ca3f",
+      "wav_guid": "e86d3bb794e6864eb4dafb16e93013bd",
+      "name": "battle_awaken_20309_3",
+      "file": "battle_awaken_20309_3.fadpcm",
+      "frequency": 48000,
+      "channels": 1,
+      "frames": 345600,
+      "header_without_offset_hex": "0015180000000001",
+      "header_chunks_hex": "0900000480bb00000800001a00d8173f",
+      "encoded_bytes": 189000,
+      "encoded_sha256": "7977170a1e2acd4a1225b7f198df0c6aef4a90c8f861bd821ab78d38712ded3e",
+      "new_timeline_ticks": 346320,
+      "metadata_contract": {
+        "event_body_sha256": "a455eaf67963e2891f9cbfba6512975aa81d7872ecd3b2f73cb8c13c0c62e77b",
+        "instrument_body_sha256": "3e72a473fc3bdacc1f96a00484b067c51fdb43878af06fc4aec29ada02a3e80f",
+        "timeline_without_length_sha256": "77dd34c85c17cab995dea291337014010d8a7afeda7450e1dab32608feae58ca"
+      },
+      "wav_record_without_index_sha256": "48a7e2b27eb3988dbab116ad934954cfe327d852cef190bca77ea550bd6de9a7"
+    },
+    {
+      "event_guid": "22497ab5e13fbf43835cae0350004270",
+      "timeline_guid": "fb19d8f4d876784b9d7eb705fb4a4cad",
+      "inst_guid": "0ec12a3fa70a8a4f822f2ad1d8d571a3",
+      "wav_guid": "11c2f122f627e642b4e5c0fb3019d371",
+      "name": "battle_awaken_20309_4",
+      "file": "battle_awaken_20309_4.fadpcm",
+      "frequency": 48000,
+      "channels": 1,
+      "frames": 139200,
+      "header_without_offset_hex": "00087f0000000001",
+      "header_chunks_hex": "0900000480bb00000800001a00ce133f",
+      "encoded_bytes": 76160,
+      "encoded_sha256": "68ca1224cc1ab453420c73aa23e4638ff6ffb10f2a391541211a9f35e2d1dfd8",
+      "new_timeline_ticks": 139920,
+      "metadata_contract": {
+        "event_body_sha256": "790bd236ff3205ed20cd300830a62f46ad1a7ad5a1b6a52823a2f992bb276194",
+        "instrument_body_sha256": "bc4cb08e5a415680a49a43a71bb71b5ba864e6ee5a6264e89ab522399356b8ba",
+        "timeline_without_length_sha256": "11ac0baa905bc52951ac7279dae2ffa61ddedce1f961f8f432a9fe9bf1332598"
+      },
+      "wav_record_without_index_sha256": "394529973b5909000c846d7ce101a7c98818f7ef1cef707664e29305fa4cbcd6"
+    },
+    {
+      "event_guid": "159ba6d594404b4b86d89971b459ecea",
+      "timeline_guid": "31797ccb4c4b514385b0b8f0d5d08284",
+      "inst_guid": "1af862d7038136418075d62dc07eadf8",
+      "wav_guid": "6eec262a433bcd41bb23ba294b703bd7",
+      "name": "battle_awaken_20309_5",
+      "file": "battle_awaken_20309_5.fadpcm",
+      "frequency": 48000,
+      "channels": 1,
+      "frames": 451200,
+      "header_without_offset_hex": "001b8a0000000001",
+      "header_chunks_hex": "0900000480bb00000800001a0086313f",
+      "encoded_bytes": 246820,
+      "encoded_sha256": "9dc85e1a12b4d02f222f93b9e62d87cb5f3fb8fafc7067bc8eceea7639c3a088",
+      "new_timeline_ticks": 451920,
+      "metadata_contract": {
+        "event_body_sha256": "03d6056beb0a85e21bcc9e8d90f770f4df77130bef0741b1d2266159e92c5888",
+        "instrument_body_sha256": "0a79c5b356512bacc112150cb064e32a83ae53629e2fc65aad73820b8ebca496",
+        "timeline_without_length_sha256": "7d16d6665ab673f6d2c5cf8f9bae711bf3ed265ad0a79f8e79299dd3004386d4"
+      },
+      "wav_record_without_index_sha256": "90114654c429481a4829af8ad43e263459b8c1344951c926d8b98403eda54a7a"
+    },
+    {
+      "event_guid": "fe1c2f77dba45d4d94a19ae62953a076",
+      "timeline_guid": "ec09cd853c95db49b3dc1b36df1f3df1",
+      "inst_guid": "f46fd038b0e5ec44afc0cb628aeede62",
+      "wav_guid": "ef1f37d1b463af4ba3b8fefaaf03a4de",
+      "name": "battle_awaken_20309_6",
+      "file": "battle_awaken_20309_6.fadpcm",
+      "frequency": 48000,
+      "channels": 1,
+      "frames": 175200,
+      "header_without_offset_hex": "000ab18000000001",
+      "header_chunks_hex": "0900000480bb00000800001a00bc213f",
+      "encoded_bytes": 95900,
+      "encoded_sha256": "2edebeda2453684115723611513a5baaf2121928e0268fad2f3e318d47e6a84b",
+      "new_timeline_ticks": 175920,
+      "metadata_contract": {
+        "event_body_sha256": "31968ec3d40a30a8e5030c6eca71e956a5a6dd47d074fcd48663bb38ec5e5e43",
+        "instrument_body_sha256": "f4d2e295c80a6e7c35fd649019b3ee832e41c93440776d73318d5dc324c1e487",
+        "timeline_without_length_sha256": "7efd16032287c2d795ee879a51b85d48231d6df1fab1c239b20118d72fdb2c19"
+      },
+      "wav_record_without_index_sha256": "5cb9c6bdb7a476f6c07fb6973efe562fed527d1b4dfa4d3d9009bc15b94f2444"
+    }
+  ],
+  "contains_complete_game_bank": false,
+  "recipient_baseline_file_hash_required": false,
+  "voice_source": {
+    "description": "Existing user-approved character recording replacements; no voice synthesis."
+  }
+}

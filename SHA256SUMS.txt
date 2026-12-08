@@ -1,0 +1,2 @@
+366684cee81ccb736d8ec4c3cb4d3fc377fbf8da6b05173960bf3bb18c1c74bc  Megumin-v0.4.2-TextFix-Upload.zip
+24cf907358d18e83b9839fdd624b465baa2b6fc3deb79844ae82d51099abca57  Megumin-v0.4.2-TextFix-Only.zip
