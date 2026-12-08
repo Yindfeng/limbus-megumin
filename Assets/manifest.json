@@ -1,7 +1,7 @@
 {
   "character": "Megumin",
   "target": 20309,
-  "version": "0.4.2",
+  "version": "0.4.3",
   "author": "wind",
   "files": [
     {
@@ -12,7 +12,8 @@
         "708ed9b1864ccd42c65c1964ab34c3c4a761b5f0458271e251c847945e52416d",
         "19bc5421ffeec7c6d856fa23ad1a0683ab0b11fd95c6ba0773f78854033fe736",
         "cde1e6f162ec3e1d98f447f721d6e7e44d69e7429216f085cc684b2d59c85cf5"
-      ]
+      ],
+      "scope": "cache"
     },
     {
       "relative": "aa9c57905471b1af2cc69c8b16b04354/9faae69d885f0070fd18612b67db438c/__data",
@@ -23,6 +24,27 @@
         "33c8c01dfdc1c9335dee08f94e99bfd2475636af9874561fad9aaa5ab0985e54",
         "e44a6fd6da6cc5a107bee587eb41fd1aba8e3a09b0af325c462409881ec8f272",
         "a5115eba0c96c66223e50f815f2ab6a5134e9873b30309d5b01154ba7b956d2f"
+      ],
+      "scope": "cache"
+    },
+    {
+      "scope": "audio",
+      "relative": "LimbusCompany_Data/StreamingAssets/Assets/Sound/FMODBuilds/Desktop/Voice_Default_S6_3.assets.bank",
+      "payload": "Assets/Audio/Voice_Default_S6_3.assets.bank",
+      "sha256": "82e7cd281f741a61504cce18c78d46562f6f511a99a6ac310862fad89da5e5ad",
+      "allowed_before": [
+        "43c2e7da5c899ddf1278f84d77b90debd8e4cb660dd886a90cf2664de408c55e",
+        "82e7cd281f741a61504cce18c78d46562f6f511a99a6ac310862fad89da5e5ad"
+      ]
+    },
+    {
+      "scope": "audio",
+      "relative": "LimbusCompany_Data/StreamingAssets/Assets/Sound/FMODBuilds/Desktop/Voice_Default_S6_3.bank",
+      "payload": "Assets/Audio/Voice_Default_S6_3.bank",
+      "sha256": "54e2bd7a48f54356c9c906efdefbbd73f70833adb67dce63bcb4ac3b3e9142ca",
+      "allowed_before": [
+        "568322019a49989aa720570d0f7fef15e722de00688a42db1571a18cce867e23",
+        "54e2bd7a48f54356c9c906efdefbbd73f70833adb67dce63bcb4ac3b3e9142ca"
       ]
     }
   ],
